@@ -74,9 +74,9 @@ Everything profiled for Liberty Global is published on APIs.io rather than in th
 
 ### APIs (3)
 
-- [Liberty Global Applications API](https://apis.io/apis/liberty-global/liberty-global-applications-api/) — The Applications API from Liberty Global — 2 operation(s) for applications.
 - [Liberty Global Maintainer API](https://apis.io/apis/liberty-global/liberty-global-maintainer-api/) — The Maintainer API from Liberty Global — 4 operation(s) for maintainer.
 - [Liberty Global STB API](https://apis.io/apis/liberty-global/liberty-global-stb-api/) — The STB API from Liberty Global — 2 operation(s) for stb.
+- [Liberty Global Applications API](https://apis.io/apis/liberty-global/liberty-global-applications-api/) — The Applications API from Liberty Global, for applications.
 
 ### Published properties
 
@@ -94,6 +94,25 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Liberty Global Agentic Access](https://apis.io/agentic-access/liberty-global/liberty-global-agentic-access/)
 
+#### JSON Schema (8)
+
+The data models the API reads and writes.
+
+- [Application](https://apis.io/schemas/liberty-global/liberty-global-application/)
+- [ApplicationForUpdate](https://apis.io/schemas/liberty-global/liberty-global-application-for-update/)
+- [Maintainer](https://apis.io/schemas/liberty-global/liberty-global-maintainer/)
+- [MaintainerApplicationDetails](https://apis.io/schemas/liberty-global/liberty-global-maintainer-application-details/)
+- [MaintainerForUpdate](https://apis.io/schemas/liberty-global/liberty-global-maintainer-for-update/)
+- [MaintainerList](https://apis.io/schemas/liberty-global/liberty-global-maintainer-list/)
+- [StbApplicationDetails](https://apis.io/schemas/liberty-global/liberty-global-stb-application-details/)
+- [StbApplicationsList](https://apis.io/schemas/liberty-global/liberty-global-stb-applications-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Liberty Global Context](https://apis.io/jsonld/liberty-global/liberty-global-context/)
+
 #### Collections (3)
 
 Postman and Open Collection request collections.
@@ -109,6 +128,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Liberty Global Appstore Bundle Service Overlay](https://apis.io/overlays/liberty-global/liberty-global-appstore-bundle-service-overlay/)
 - [Liberty Global Appstore Caching Service Overlay](https://apis.io/overlays/liberty-global/liberty-global-appstore-caching-service-overlay/)
 - [Liberty Global Appstore Metadata Service Overlay](https://apis.io/overlays/liberty-global/liberty-global-appstore-metadata-service-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Liberty Global API Rules](https://apis.io/rules/liberty-global/liberty-global-rules/)
 
 #### Security (3)
 
@@ -131,18 +156,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 37.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 42.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 69.6 |
-| Contract quality | 41.2 |
-| Contract governance | 18.2 |
-| Operational transparency | 18.4 |
+| Contract quality | 44.8 |
+| Contract governance | 31.8 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 39.9 |
-| Access clarity | 28.9 |
+| Access clarity | 38.3 |
 
-**Agent readiness 29.0** — agent-ready
+**Agent readiness 45.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -150,7 +175,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
@@ -161,10 +186,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.0** — Telecommunications
 
